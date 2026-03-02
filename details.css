@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9 ;
+}
+
+.back-btn{
+    margin:20px;
+    padding:8px 15px;
+    border:none;
+    background: #333;
+    color: white;
+    cursor:pointer;
+    border-radius: 5px;
+}
+
+.details-container{
+    width:60%;
+    margin: 10px auto;
+    background: white;
+    gap: 40px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.country-flag {
+    width : 300px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.country-name {
+    margin-bottom: 20px;
+}
+
+.country-info p{
+    margin: 8px 0;
+    font-size: 16px;
+}
